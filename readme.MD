@@ -4,6 +4,8 @@ This project implements a Machine Learning-based fault detection and protection 
 
 The goal of this system is not just to classify faults, but to integrate the model directly into the simulation and use its predictions to actively control and protect the converter in real-time.
 
+NOTE: The project is done in MATLAB Simulink R2025b version.
+
 ---
 
 ## 🚀 Project Overview
