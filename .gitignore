@@ -1,0 +1,14 @@
+# MATLAB
+slprj/
+*.slxc
+
+# Python
+__pycache__/
+*.pyc
+
+# Data (optional but recommended)
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
